@@ -2,4 +2,4 @@
 [![rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/sichyo03/makefun-tiny-spreadsheet/rank.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-20261201)
 [![reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/sichyo03/makefun-tiny-spreadsheet/reward.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-20261201)
 
-Tiny spreadsheet evaluator for make.fun's formula subset, Brotli-packed. Referral: p3gwn12d
+Brotli-packed spreadsheet evaluator for make.fun's formula subset. Referral: p3gwn12d
